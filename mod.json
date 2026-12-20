@@ -1,0 +1,8 @@
+{
+	"id": "joey-deterministic_cat_golf",
+	"version": "1.0.0",
+	"name": "Deterministic Cat Golf",
+	"author": "Joey",
+	"description": "Makes the game physics and timers deterministic.",
+	"mod_script": "res://mods/deterministic_cat_golf/deterministic_cat_golf.gd"
+}
